@@ -21,7 +21,11 @@
       "@type": "ProfessionalService",
       "name": "GovaGuard",
       "url": "https://govaguard.com/",
-      "description": "Founder-led consulting for security certifications: ISO 27001, SOC 2, BSI C5, NIS2, DORA, HIPAA.",
+      "description": "Founder-led cybersecurity firm: certification and audit readiness, security engineering and offensive security for startups and the Mittelstand. Building Grube, a vulnerability and patch management platform.",
+      "founder": [
+        {"@type": "Person", "name": "Manuel Eckarth"},
+        {"@type": "Person", "name": "Nils Carstensen"}
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Holleratherstraße 9",
@@ -48,12 +52,11 @@
                 <span class="logo-bracket">]</span>
             </div>
             <div class="nav-links">
-                <a href="/iso-27001" class="nav-link">ISO 27001</a>
-                <a href="/soc-2" class="nav-link">SOC 2</a>
-                <a href="/de/c5-testat" class="nav-link">C5</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="/grube" class="nav-link nav-link-grube">Grube</a>
+                <a href="#founders" class="nav-link">Founders</a>
                 <a href="/insights" class="nav-link">Insights</a>
-                <a href="/cost-estimator" class="nav-link">Calculator</a>
-                {{if .BookingURL}}<a href="{{.BookingURL}}" target="_blank" rel="noopener" class="nav-link nav-link-cta" data-umami-event="book-call">Book Intro Call</a>{{else}}<a href="#contact" class="nav-link nav-link-cta">Secure Consultation</a>{{end}}
+                {{if .BookingURL}}<a href="{{.BookingURL}}" target="_blank" rel="noopener" class="nav-link nav-link-cta" data-umami-event="book-call">Book Intro Call</a>{{else}}<a href="#contact" class="nav-link nav-link-cta">Talk to a Founder</a>{{end}}
             </div>
         </div>
     </nav>
@@ -63,18 +66,19 @@
         <div class="hero-container">
             <div class="hero-badge">
                 <span class="status-dot"></span>
-                <span>Founder-Led &middot; Cologne &middot; EU + US</span>
+                <span>Founder-Led &middot; Cologne &middot; Cybersecurity</span>
             </div>
 
             <h1 class="hero-title">
-                <span class="title-line">Security Certifications</span>
-                <span class="title-line title-line-accent">That Open Markets</span>
+                <span class="title-line">Security that holds up.</span>
+                <span class="title-line title-line-accent">Built by practitioners.</span>
             </h1>
 
             <p class="hero-description">
-                ISO 27001, SOC 2 and BSI C5 — run personally by our two founders,
-                from gap analysis to passed audit. Fixed scope, fixed quote,
-                no compliance theater. Your team keeps shipping.
+                GovaGuard is a founder-led cybersecurity firm for startups and the
+                Mittelstand. We get you audit-ready, build the defenses that matter
+                and test them until they are waterproof. Senior expertise, without
+                the consulting machine.
             </p>
 
             <div class="hero-cta">
@@ -85,19 +89,19 @@
                 </a>
                 {{else}}
                 <a href="#contact" class="btn btn-primary">
-                    <span class="btn-text">Request Secure Consultation</span>
+                    <span class="btn-text">Talk to a founder</span>
                     <span class="btn-arrow">→</span>
                 </a>
                 {{end}}
-                <a href="#contact" class="hero-secondary">Prefer writing? Use the secure form ↓</a>
+                <a href="#grube" class="hero-secondary hero-secondary-grube" data-umami-event="hero-grube">See what we're building ↓</a>
                 <div class="hero-stats">
                     <div class="stat">
                         <div class="stat-number">2</div>
                         <div class="stat-label">Founders on every engagement</div>
                     </div>
                     <div class="stat">
-                        <div class="stat-number">1</div>
-                        <div class="stat-label">Control set — ISO 27001, SOC 2, C5</div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Handoffs to juniors</div>
                     </div>
                     <div class="stat">
                         <div class="stat-number">24h</div>
@@ -111,118 +115,242 @@
         <div class="grid-overlay"></div>
     </section>
 
-    <!-- Framework Router -->
-    <section id="frameworks" class="services">
+    <!-- How we work -->
+    <section id="how" class="services">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">// CERTIFICATION FRAMEWORKS</span>
-                <h2 class="section-title">Three Certificates Open Most Markets</h2>
+                <span class="section-tag">// HOW WE WORK</span>
+                <h2 class="section-title">No pyramid. No methodology theater.</h2>
             </div>
 
-            <div class="framework-grid">
-                <div class="framework-card">
-                    <span class="framework-region">EU · Global</span>
-                    <h3>ISO 27001</h3>
-                    <p>The certificate that unlocks enterprise sales. Gap analysis to passed audit, without the 12-month slog.</p>
-                    <a href="/iso-27001" class="framework-link">Read more →</a>
+            <div class="principles-grid">
+                <div class="principle">
+                    <h3>The people you meet do the work.</h3>
+                    <p>Both founders are hands-on in every engagement, from the first call to the final report. No sales layer, no junior bench.</p>
                 </div>
-                <div class="framework-card">
-                    <span class="framework-region">United States</span>
-                    <h3>SOC 2</h3>
-                    <p>The report every US enterprise buyer asks for. We reuse your ISO 27001 work instead of duplicating it.</p>
-                    <a href="/soc-2" class="framework-link">Read more →</a>
+                <div class="principle">
+                    <h3>Your situation, not our template.</h3>
+                    <p>We start from where you stand and what you risk, not from a 400-page delivery method. Small steps with immediate effect beat a perfect plan nobody follows.</p>
                 </div>
-                <div class="framework-card">
-                    <span class="framework-region">Germany</span>
-                    <h3>BSI C5</h3>
-                    <p>Mandatory in practice for public sector and healthcare cloud (§ 393 SGB V). Preparation that holds up to the auditor.</p>
-                    <a href="/de/c5-testat" class="framework-link">Mehr erfahren →</a>
+                <div class="principle">
+                    <h3>Enablement over dependency.</h3>
+                    <p>We work closely with your team, and we leave it able to run what we built together. No lock-in by design.</p>
                 </div>
-            </div>
-
-            <div class="framework-list-compact">
-                <p class="framework-list-intro">Also in our practice:</p>
-                <ul>
-                    <li><a href="/de/nis2">NIS2</a> <span>— EU legal obligation with real fines; check your scope (DE)</span></li>
-                    <li><a href="/dora">DORA</a> <span>— in force since January 2025, for financial entities and their ICT providers</span></li>
-                    <li><a href="/hipaa">HIPAA / HITRUST</a> <span>— the entry ticket for US health tech</span></li>
-                    <li><a href="/iso-42001">ISO 42001</a> <span>— certifiable AI governance, built on your ISMS</span></li>
-                    <li><a href="/cra">Cyber Resilience Act</a> <span>— CE marking for software, full obligations December 2027</span></li>
-                </ul>
-            </div>
-
-            <div class="inline-cta">
-                <p>Not sure which one your deal needs? Ask us — we run all of them.</p>
-                {{if .BookingURL}}
-                <a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book an intro call →</a>
-                {{else}}
-                <a href="#contact">Request Secure Consultation →</a>
-                {{end}}
+                <div class="principle">
+                    <h3>Specialists when the job needs them.</h3>
+                    <p>For niche depth, we bring in vetted experts from our network. We scope the work, lead it and stand behind the result.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- How it works -->
-    <section id="process" class="services">
+    <!-- Services -->
+    <section id="services" class="practices">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">// HOW IT WORKS</span>
-                <h2 class="section-title">You Hand It Over. We Run It.</h2>
+                <span class="section-tag">// WHAT WE DO</span>
+                <h2 class="section-title">Audit-ready. Resilient. Waterproof.</h2>
+                <p class="section-lede">Three practices, one standard: security that holds up in the audit, in daily operations and under attack.</p>
             </div>
 
-            <div class="services-grid">
-                <div class="service-card" data-index="01">
-                    <div class="service-header">
-                        <span class="service-number">01</span>
-                        <h3 class="service-title">Gap Analysis</h3>
-                    </div>
-                    <p class="service-description">
-                        The small first step: we measure the real distance between where
-                        you stand and the certificate you need — and turn it into a fixed quote.
+            <div class="practices-grid">
+                <article class="practice-card" data-index="01">
+                    <span class="practice-outcome">01 · Audit-ready</span>
+                    <h3 class="practice-title">Certification &amp; audit readiness</h3>
+                    <p class="practice-description">
+                        We navigate the framework landscape with you and take you from
+                        your status quo to audit-ready: gap assessment, roadmap,
+                        implementation support, internal audits and support during the
+                        audit itself.
                     </p>
-                </div>
+                    <ul class="chip-list" aria-label="Frameworks">
+                        <li><a href="/iso-27001">ISO 27001</a></li>
+                        <li><a href="/de/c5-testat">BSI C5</a></li>
+                        <li><a href="/soc-2">SOC 2</a></li>
+                        <li><a href="/de/nis2">NIS2</a></li>
+                        <li><a href="/dora">DORA</a></li>
+                        <li><a href="/cra">CRA</a></li>
+                        <li><a href="/iso-42001">ISO 42001</a></li>
+                        <li><a href="/hipaa">HIPAA</a></li>
+                    </ul>
+                    <a href="/cost-estimator" class="practice-link">Estimate cost &amp; timeline →</a>
+                </article>
 
-                <div class="service-card" data-index="02">
-                    <div class="service-header">
-                        <span class="service-number">02</span>
-                        <h3 class="service-title">We Build</h3>
-                    </div>
-                    <p class="service-description">
-                        We build the management system on your stack — one control set
-                        that can produce ISO 27001, SOC 2 and C5. Your engineers stay on product.
+                <article class="practice-card" data-index="02">
+                    <span class="practice-outcome">02 · Resilient</span>
+                    <h3 class="practice-title">Security engineering &amp; specialist topics</h3>
+                    <p class="practice-description">
+                        Specialist depth where it counts. We design and implement, or we
+                        review what you already run.
                     </p>
-                </div>
+                    <div class="practice-columns">
+                        <div>
+                            <p class="practice-subhead">Governance &amp; resilience</p>
+                            <ul class="practice-list">
+                                <li>ISMS &amp; risk management</li>
+                                <li>Business continuity &amp; disaster recovery</li>
+                                <li>Incident response readiness</li>
+                                <li>Supplier &amp; third-party risk</li>
+                                <li>AI governance</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="practice-subhead">Technical defense</p>
+                            <ul class="practice-list">
+                                <li>Identity, authentication &amp; access</li>
+                                <li>Cloud &amp; infrastructure hardening</li>
+                                <li>Logging &amp; detection</li>
+                                <li>Vulnerability &amp; patch management</li>
+                                <li>Secure development &amp; SBOM</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
 
-                <div class="service-card" data-index="03">
-                    <div class="service-header">
-                        <span class="service-number">03</span>
-                        <h3 class="service-title">You Pass</h3>
-                    </div>
-                    <p class="service-description">
-                        We prepare the evidence and sit in the audit with you.
-                        After the certificate, we keep it audit-ready.
+                <article class="practice-card" data-index="03">
+                    <span class="practice-outcome">03 · Waterproof</span>
+                    <h3 class="practice-title">Offensive security</h3>
+                    <p class="practice-description">
+                        To test it all. We attack what was built before someone else
+                        does, and translate every finding into a fix your team can act on.
                     </p>
-                </div>
+                    <ul class="practice-list">
+                        <li>Penetration tests: web, API, cloud, infrastructure</li>
+                        <li>Red-team exercises</li>
+                        <li>Phishing simulations</li>
+                        <li>Retests that confirm the fix</li>
+                    </ul>
+                    <p class="practice-note">Delivered with vetted specialists from our network, scoped and led by us.</p>
+                </article>
             </div>
 
-            <div class="inline-cta">
-                <p>The gap analysis is the whole commitment. Everything after it comes with a fixed quote.</p>
-                {{if .BookingURL}}
-                <a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book an intro call →</a>
-                {{else}}
-                <a href="#contact">Request Secure Consultation →</a>
-                {{end}}
+            <div class="audience-strip">
+                <span class="section-tag">// WHO WE WORK WITH</span>
+                <p>Startups and Mittelstand companies, in tech and beyond. We are strongest where security meets regulation: health and MedTech, cloud and SaaS, NIS2-regulated industry, and ICT providers to the financial sector.</p>
             </div>
         </div>
     </section>
 
-    <!-- Who you work with -->
-    <section class="founders" id="proof">
+    <!-- Grube -->
+    <section id="grube" class="grube">
         <div class="section-container">
-            <div class="founders-strip">
-                <span class="section-tag">// WHO YOU WORK WITH</span>
-                <p>Every engagement is led personally by <strong>Nils Carstensen</strong> and <strong>Manuel Eckarth</strong>, GovaGuard's founders — practitioners who hold active CTO and CISO roles, build the management systems they certify, and sit in the audits they prepare. No handoff to juniors.</p>
-                <p class="founders-meta">Deep practice in medical devices (SaMD/FDA), cloud for the public sector and healthcare (§ 393 SGB V), and ICT vendors serving financial entities. Also hands-on: penetration tests and red-team exercises, usually as part of certification readiness.</p>
+            <div class="grube-intro">
+                <div class="grube-intro-text">
+                    <span class="section-tag grube-tag">// WHAT WE'RE BUILDING</span>
+                    <div class="grube-brand">
+                        <img src="/static/img/grube/grube-logo-dark.svg" alt="Grube" class="grube-logo" width="173" height="42">
+                        <span class="grube-by">by GovaGuard</span>
+                        <span class="grube-badge">Alpha</span>
+                    </div>
+                    <h2 class="section-title">Know your exposure.<br>Then fix what matters.</h2>
+                    <p class="grube-lede">
+                        An audit is a snapshot. So is a pentest. Your exposure changes every day.
+                    </p>
+                    <p class="grube-body">
+                        AI is finding vulnerabilities faster than ever, for defenders and
+                        attackers alike. Exploited vulnerabilities are now the most common way
+                        breaches begin, and organisations take a median of 43 days to fix the
+                        ones already under attack. In every engagement we saw the same gap,
+                        so we are building the tool we wanted our clients to have.
+                    </p>
+                    <p class="grube-claim">Gain clarity. Take the lead.</p>
+                </div>
+
+                <!-- PLACEHOLDER: replace with a real screenshot of the Grube control board
+                     (static/img/grube/screenshot.png, ~1600x1000). html/template strips this comment. -->
+                <figure class="screenshot-frame">
+                    <div class="screenshot-bar" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                        <em>grube · control board</em>
+                    </div>
+                    <div class="screenshot-placeholder">
+                        <img src="/static/img/grube/grube-mark-dark.svg" alt="" width="48" height="48">
+                        <p>Screenshot placeholder</p>
+                        <p class="screenshot-hint">Grube control board, ~1600 × 1000 px</p>
+                    </div>
+                </figure>
+            </div>
+
+            <div class="capability-grid">
+                <div class="capability">
+                    <span class="capability-verb">See</span>
+                    <h3>Every vulnerability, one inventory</h3>
+                    <p>All major vulnerability databases in one feed, mapped to your assets. A live view of your exposure, not a quarterly spreadsheet.</p>
+                </div>
+                <div class="capability">
+                    <span class="capability-verb">Prioritise</span>
+                    <h3>What matters in your environment</h3>
+                    <p>Ranked by severity, then by your actual setup. Drill down from the dashboard to the exact line of code.</p>
+                </div>
+                <div class="capability">
+                    <span class="capability-verb">Act</span>
+                    <h3>Remediation you only approve</h3>
+                    <p>Suggested remediation paths, ready for your sign-off. One control board for every vulnerability and every patch effort, integrated with your systems.</p>
+                </div>
+                <div class="capability">
+                    <span class="capability-verb">Show</span>
+                    <h3>Patching performance over time</h3>
+                    <p>Evidence for you, your auditor and your board, from the same data your team works with.</p>
+                </div>
+            </div>
+
+            <div class="grube-footer">
+                <div class="coming-soon">
+                    <span class="coming-soon-label">Coming soon</span>
+                    <span>Automated attack paths</span>
+                    <span>Automated architecture diagrams with your real trust boundaries</span>
+                </div>
+                <div class="grube-cta">
+                    <p>Grube is in alpha. We are onboarding a small group of design partners and early adopters.</p>
+                    <div class="grube-cta-row">
+                        <a href="/?need=grube#contact" class="btn btn-grube" data-umami-event="grube-design-partner">
+                            <span class="btn-text">Become a design partner</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                        <a href="/grube" class="grube-more">More about Grube →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders -->
+    <section id="founders" class="founders-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// THE FOUNDERS</span>
+                <h2 class="section-title">Two practitioners. One standard.</h2>
+                <p class="section-lede">Together we built security, compliance and the cloud platform for an FDA-cleared, EU MDR Class IIa medical device. We started GovaGuard to bring that standard to companies without a security department of their own.</p>
+            </div>
+
+            <div class="founder-grid">
+                <article class="founder-card">
+                    <!-- PLACEHOLDER: replace with <img src="/static/img/founders/manuel.jpg" alt="Manuel Eckarth"> (square, min. 400 px). -->
+                    <div class="founder-photo" aria-hidden="true">
+                        <span>ME</span>
+                        <em>Photo</em>
+                    </div>
+                    <div class="founder-text">
+                        <h3>Manuel Eckarth</h3>
+                        <p class="founder-role">Co-founder · Governance, compliance &amp; audit</p>
+                        <p>Security leader in MedTech. Built an ISMS from the ground up through ISO 27001 certification and a BSI C5 Type 2 attestation, and set the application security requirements for an FDA-cleared, EU MDR Class IIa platform. Works daily across GDPR, HIPAA, NIS2, the Cyber Resilience Act and the EU AI Act, plus identity &amp; access, endpoint security and supplier assessments.</p>
+                        <p class="founder-meta">ISO 27001 Lead Implementer · M.Sc. Business Informatics · previously automation projects at Deutsche Post DHL</p>
+                    </div>
+                </article>
+
+                <article class="founder-card">
+                    <!-- PLACEHOLDER: replace with <img src="/static/img/founders/nils.jpg" alt="Nils Carstensen"> (square, min. 400 px). -->
+                    <div class="founder-photo" aria-hidden="true">
+                        <span>NC</span>
+                        <em>Photo</em>
+                    </div>
+                    <div class="founder-text">
+                        <h3>Nils Carstensen</h3>
+                        <p class="founder-role">Co-founder · Security engineering &amp; Grube</p>
+                        <p>Head of Technology in MedTech, leading cloud infrastructure, software development and platform engineering: the backbone that connects medical devices to the cloud. Kubernetes, AWS and Azure, low-latency video pipelines and embedded systems on NVIDIA Jetson. Leads the engineering of Grube.</p>
+                        <p class="founder-meta">DevOps and platform engineering since 2020</p>
+                    </div>
+                </article>
             </div>
             <!-- TESTIMONIALS (prepared, intentionally disabled).
                  html/template strips HTML comments from rendered output, so this block never ships.
@@ -251,8 +379,9 @@
                     <span class="section-tag">// SECURE CHANNEL</span>
                     <h2 class="section-title">Talk Directly to the Founders</h2>
                     <p class="contact-description">
-                        Your message goes directly to the founders — no sales team, no ticket
-                        queue. We respond to qualified inquiries within 24 hours.
+                        An audit coming up, a specific security problem, a system to test,
+                        or early access to Grube: your message goes directly to the
+                        founders. No sales team, no ticket queue. We respond within 24 hours.
                     </p>
 
                     <div class="contact-methods">
@@ -262,7 +391,7 @@
                         </div>
                         <div class="contact-method">
                             <span class="contact-label">Your Contacts</span>
-                            <span class="contact-value">Nils Carstensen &amp; Manuel Eckarth</span>
+                            <span class="contact-value">Manuel Eckarth &amp; Nils Carstensen</span>
                         </div>
                     </div>
                 </div>
@@ -271,7 +400,7 @@
                     {{if .BookingURL}}
                     <div class="booking-card">
                         <p class="booking-title">Fastest path: book an intro call</p>
-                        <p class="booking-note">Pick a slot — you'll talk to a founder, not a sales team.</p>
+                        <p class="booking-note">Pick a slot. You'll talk to a founder, not a sales team.</p>
                         <a href="{{.BookingURL}}" target="_blank" rel="noopener" class="btn btn-primary btn-full" data-umami-event="book-call">
                             <span class="btn-text">Book an intro call</span>
                             <span class="btn-arrow">→</span>
@@ -328,10 +457,20 @@
                             <label for="framework" class="form-label">What do you need?</label>
                             <select id="framework" name="framework" class="form-select">
                                 <option value="">Not sure yet</option>
-                                <option value="iso-27001">ISO 27001</option>
-                                <option value="c5">BSI C5</option>
-                                <option value="soc-2">SOC 2</option>
-                                <option value="nis2">NIS2</option>
+                                <optgroup label="Services">
+                                    <option value="audit-readiness">Certification &amp; audit readiness</option>
+                                    <option value="engineering">Security engineering &amp; specialist topics</option>
+                                    <option value="offensive">Offensive security / pentest</option>
+                                </optgroup>
+                                <optgroup label="Grube">
+                                    <option value="grube">Grube: design partner / early access</option>
+                                </optgroup>
+                                <optgroup label="A specific framework">
+                                    <option value="iso-27001">ISO 27001</option>
+                                    <option value="c5">BSI C5</option>
+                                    <option value="soc-2">SOC 2</option>
+                                    <option value="nis2">NIS2</option>
+                                </optgroup>
                                 <option value="other">Something else</option>
                             </select>
                         </div>
@@ -344,14 +483,14 @@
                                 class="form-textarea"
                                 rows="4"
                                 required
-                                placeholder="Describe your security requirements..."
+                                placeholder="Where do you stand, and what do you need?"
                             ></textarea>
                         </div>
 
                         <input type="hidden" id="source_page" name="source_page" value="">
 
                         <button type="submit" class="btn btn-primary btn-full" data-umami-event="form-submit">
-                            <span class="btn-text">Request Secure Consultation</span>
+                            <span class="btn-text">Send to the founders</span>
                             <span class="btn-arrow">→</span>
                         </button>
 
@@ -378,8 +517,8 @@
                         <span class="logo-bracket">]</span>
                     </div>
                     <p class="footer-tagline">
-                        Security Certification Consulting<br>
-                        ISO 27001 · SOC 2 · BSI C5 — founder-led, from Cologne
+                        Founder-led cybersecurity firm from Cologne<br>
+                        Audit readiness · Security engineering · Offensive security
                     </p>
                 </div>
 
@@ -389,14 +528,17 @@
                         <ul class="footer-list">
                             {{if .BookingURL}}<li><a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book intro call</a></li>{{end}}
                             <li><a href="#contact">Secure form</a></li>
-                            <li><a href="#process">How we work</a></li>
-                            <li><a href="#frameworks">Frameworks</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#how">How we work</a></li>
+                            <li><a href="/cost-estimator">Cost estimator</a></li>
                         </ul>
                     </div>
 
                     <div class="footer-column">
                         <p class="footer-heading">Company</p>
                         <ul class="footer-list">
+                            <li><a href="/grube">Grube by GovaGuard</a></li>
+                            <li><a href="#founders">Founders</a></li>
                             <li><a href="/insights">Insights</a></li>
                             <li><a href="#contact">Contact</a></li>
                             <li><a href="/imprint">Imprint</a></li>

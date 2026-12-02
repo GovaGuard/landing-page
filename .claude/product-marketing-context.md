@@ -3,6 +3,24 @@
 > Last updated: 2026-09-17. Drafted from the live site, the site blueprint, and session decisions.
 > Confidence tags: 🟢 verified (from site/founder decisions) · 🟡 medium (inferred from strategy work) · 🔴 assumed (needs founder confirmation).
 
+## 0. Positioning v2 — 2026-12-02 (supersedes conflicting points below)
+
+> Founder decision (Manuel, 2026-12-02). Sections 1–14 describe the earlier certification-only positioning; where they conflict with this section, this section wins. Framework pages and insights stay as they are and now sit under practice 01.
+
+- **Category** 🟢: founder-led **cybersecurity firm** (boutique), not a "certification consultancy". Led by expertise and experience, not by stiff delivery methodology. Both founders are dedicated to GovaGuard.
+- **Audience** 🟢: startups and Mittelstand, in tech and beyond. Proof is strongest where security meets regulation: health/MedTech, cloud/SaaS, NIS2-regulated industry, ICT providers to finance.
+- **Language** 🟢: English first; German homepage to follow once the English version is final.
+- **Hero** 🟢: "Security that holds up. Built by practitioners." Product bridge line: "Know your exposure. Then fix what matters."
+- **Three practices** 🟢 (outcome tags: *Audit-ready. Resilient. Waterproof.*):
+  1. **Certification & audit readiness** (Audit-ready): navigate frameworks, gap assessment, roadmap, implementation support, internal audits, audit support. Close alignment and enablement.
+  2. **Security engineering & specialist topics** (Resilient): governance & resilience (ISMS/risk, BCM/DR, incident readiness, supplier risk, AI governance) + technical defense (identity/authentication/access, cloud & infra hardening, logging & detection, vulnerability & patch management, secure development & SBOM). Design and implement, or review.
+  3. **Offensive security** (Waterproof, "to test it all"): pentests, red team, phishing simulation, retests. Delivered with vetted specialists from the network, scoped and led by GovaGuard.
+- **Product: Grube by GovaGuard** 🟢 — always written "Grube by GovaGuard" (name collides with a German forestry retailer). Status: **alpha**, design partners and early adopters welcome. Claims approved as existing: vulnerability inventory from all major vulnerability databases; prioritisation by severity, then by the customer's environment; drill-down to the source line of code; live exposure view; suggested remediation paths the customer only approves; one control board for all vulnerabilities and patch efforts; integrations to customer systems; patching performance over time as evidence for team, auditor and board. **Coming soon only**: automated attack paths; automated architecture diagrams with real trust boundaries.
+- **Product narrative** 🟢: AI finds vulnerabilities faster than ever (both sides) → defense has to scale up → "Gain clarity. Take the lead." Audits and pentests are snapshots; Grube keeps watch between engagements. Never state that the product will replace the consulting.
+- **Stats in use** 🟡 (from secondary coverage; verify against primary reports before launch): Verizon DBIR 2026 — exploitation of vulnerabilities is the #1 initial access vector; median 43 days (up from 32) to fully remediate known-exploited vulnerabilities. Google GTIG 2026 — AI is changing the pace and profile of vulnerability discovery.
+- **Founder proof** 🟢 (from LinkedIn, employer not named on site): Manuel — security leader in MedTech; built ISMS through ISO 27001 certification and BSI C5 Type 2 attestation; app-sec requirements for an FDA-cleared, EU MDR Class IIa platform; GDPR/HIPAA/NIS2/CRA/AI Act; IAM, MDM, supplier assessments; ISO 27001 Lead Implementer; M.Sc. Business Informatics; previously Deutsche Post DHL automation. Nils — Head of Technology in MedTech; cloud infrastructure, software development, platform engineering; Kubernetes, AWS, Azure; video pipelines; NVIDIA Jetson embedded; DevOps/platform since 2020; leads Grube engineering ("the engineering crack").
+- **Open items**: founder photos, Grube screenshot (placeholders on site), German homepage, nav update on framework/insight pages.
+
 ## 1. Product Overview
 
 - **One-liner** 🟢: Executive-led CTO & CISO consulting that gets companies the security certifications that open markets.

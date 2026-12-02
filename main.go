@@ -46,11 +46,15 @@ type ContactForm struct {
 
 // frameworkOptions maps form select values to Notion "Framework" select names.
 var frameworkOptions = map[string]string{
-	"iso-27001": "ISO 27001",
-	"c5":        "BSI C5",
-	"soc-2":     "SOC 2",
-	"nis2":      "NIS2",
-	"other":     "Other / not sure",
+	"audit-readiness": "Certification & audit readiness",
+	"engineering":     "Security engineering",
+	"offensive":       "Offensive security",
+	"grube":           "Grube design partner",
+	"iso-27001":       "ISO 27001",
+	"c5":              "BSI C5",
+	"soc-2":           "SOC 2",
+	"nis2":            "NIS2",
+	"other":           "Other / not sure",
 }
 
 // insightPage drives the /insights article routes and the sitemap.
@@ -411,11 +415,20 @@ func main() {
 			return
 		}
 		data := PageData{
-			Title:       "GovaGuard — ISO 27001, C5 & SOC 2 Consulting from Germany",
-			Description: "Founder-led consulting for security certifications: ISO 27001, SOC 2 and BSI C5, from gap analysis to passed audit. Fixed scope, direct founder access.",
+			Title:       "GovaGuard — Founder-Led Cybersecurity Firm from Cologne",
+			Description: "Founder-led cybersecurity firm for startups and the Mittelstand: audit readiness, security engineering and offensive security. Now building Grube.",
 			BookingURL:  bookingURL,
 		}
 		tmpl.ExecuteTemplate(w, "index.html", data)
+	})
+
+	// Grube product page
+	http.HandleFunc("/grube", func(w http.ResponseWriter, r *http.Request) {
+		data := PageData{
+			Title:       "Grube by GovaGuard — Vulnerability & Patch Management",
+			Description: "Know your exposure, then fix what matters: every vulnerability in one inventory, prioritised for your environment, with patching performance as evidence.",
+		}
+		tmpl.ExecuteTemplate(w, "grube.html", data)
 	})
 
 	// Framework pages
@@ -608,7 +621,7 @@ func main() {
 	http.HandleFunc("/imprint", func(w http.ResponseWriter, r *http.Request) {
 		data := PageData{
 			Title:       "Imprint - GovaGuard",
-			Description: "Legal information and imprint for GovaGuard, security certification consulting from Cologne, Germany.",
+			Description: "Legal information and imprint for GovaGuard, a founder-led cybersecurity firm from Cologne, Germany.",
 		}
 		tmpl.ExecuteTemplate(w, "imprint.html", data)
 	})
@@ -626,7 +639,7 @@ func main() {
 	http.HandleFunc("/sitemap.xml", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "application/xml")
 		staticPaths := []string{
-			"/", "/iso-27001", "/soc-2", "/dora", "/hipaa", "/iso-42001", "/cra",
+			"/", "/grube", "/iso-27001", "/soc-2", "/dora", "/hipaa", "/iso-42001", "/cra",
 			"/compare/soc-2-vs-iso-27001", "/de/c5-testat", "/de/iso-27001-beratung",
 			"/de/nis2", "/de/c5-vs-iso-27001", "/cost-estimator",
 			"/imprint", "/privacy",

@@ -30,11 +30,11 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // Observe service cards
-    document.querySelectorAll('.service-card').forEach((card, index) => {
+    // Observe cards (reveal on scroll)
+    document.querySelectorAll('.service-card, .practice-card, .principle, .capability, .founder-card, .stat-tile').forEach((card, index) => {
         card.style.opacity = '0';
         card.style.transform = 'translateY(30px)';
-        card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+        card.style.transition = `all 0.6s ease ${(index % 4) * 0.1}s`;
         observer.observe(card);
     });
 
