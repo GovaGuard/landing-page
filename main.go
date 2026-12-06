@@ -415,8 +415,8 @@ func main() {
 			return
 		}
 		data := PageData{
-			Title:       "GovaGuard — Founder-Led Cybersecurity Firm from Cologne",
-			Description: "Founder-led cybersecurity firm for startups and the Mittelstand: audit readiness, security engineering and offensive security. Now building Grube.",
+			Title:       "Healthtech Security · Consultancy · Cologne",
+			Description: "Healthtech security that passes audits, regulators and customers: fixed-price Security and Audit Readiness Check, founder-led from Cologne.",
 			BookingURL:  bookingURL,
 		}
 		tmpl.ExecuteTemplate(w, "index.html", data)

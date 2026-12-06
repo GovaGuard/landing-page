@@ -304,3 +304,21 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 });
+
+// Process timeline: clicking a step number opens its details, closes the
+// others and moves the green highlight to that step.
+(function () {
+    var dots = document.querySelectorAll('.timeline-dot[aria-controls]');
+    dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+            var wasOpen = dot.getAttribute('aria-expanded') === 'true';
+            dots.forEach(function (other) {
+                var panel = document.getElementById(other.getAttribute('aria-controls'));
+                var isThis = other === dot;
+                other.setAttribute('aria-expanded', String(isThis && !wasOpen));
+                if (panel) panel.hidden = !(isThis && !wasOpen);
+                other.closest('.timeline-step').classList.toggle('is-active', isThis);
+            });
+        });
+    });
+})();
