@@ -415,7 +415,7 @@ func main() {
 			return
 		}
 		data := PageData{
-			Title:       "Healthtech Security · Consultancy · Cologne",
+			Title:       "Healthtech Security · Consultancy · Cologne | GovaGuard",
 			Description: "Healthtech security that passes audits, regulators and customers: fixed-price Security and Audit Readiness Check, founder-led from Cologne.",
 			BookingURL:  bookingURL,
 		}

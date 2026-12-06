@@ -3043,3 +3043,10 @@ button.timeline-dot:focus-visible {
     border: 1px solid var(--color-border);
     padding: 0;
 }
+
+/* Logo as "back to top" link */
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
