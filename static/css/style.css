@@ -2946,6 +2946,17 @@ html[lang="en"] summary {
     line-height: 1.6;
 }
 
+/* Grube bridge in step 04: same green as the Grube brand */
+.timeline-grube {
+    color: var(--color-grube);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--color-grube-dim);
+}
+
+.timeline-grube:hover {
+    border-bottom-style: solid;
+}
+
 
 /* Clickable step numbers */
 button.timeline-dot {
