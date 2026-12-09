@@ -81,7 +81,7 @@ var insightPages = []insightPage{
 	{"/insights/soc-2-evidence-list", "insight-soc2-evidence.html", "SOC 2 Evidence List: What Auditors Request | GovaGuard", "The evidence categories behind a SOC 2 Type II: what auditors ask for, which artifacts satisfy them, and what to automate versus collect by hand."},
 	{"/insights/cpa-firm-from-europe", "insight-cpa-europe.html", "Choosing a SOC 2 Auditor from Europe | GovaGuard", "Any licensed CPA firm can attest a European company. Selection criteria, remote fieldwork reality, pricing, and the red flags to walk away from."},
 	{"/insights/soc-2-observation-window", "insight-soc2-window.html", "SOC 2 Observation Window: 3 or 12 Months? | GovaGuard", "The Type II observation window decision: what buyers accept, what a short first window costs later, and the pragmatic path most SaaS teams take."},
-	{"/insights/baa-guide-eu-vendors", "insight-baa.html", "BAA Guide for EU Health-Tech Vendors | GovaGuard", "Business associate agreements for European vendors entering US healthcare: the chain of liability, subcontractors, and clauses to negotiate."},
+	{"/insights/baa-guide-eu-vendors", "insight-baa.html", "BAA Guide for EU Health Tech Vendors | GovaGuard", "Business associate agreements for European vendors entering US healthcare: the chain of liability, subcontractors, and clauses to negotiate."},
 	{"/insights/dora-article-30-clauses", "insight-dora30.html", "DORA Article 30 Clauses for Vendors | GovaGuard", "The contract clauses financial customers must impose on ICT vendors under DORA Article 30 — and how to sign them without overpromising."},
 	{"/insights/hitrust-e1-i1-r2", "insight-hitrust.html", "HITRUST e1, i1 or r2: Which Tier? | GovaGuard", "The three HITRUST assessment tiers compared: control counts, effort, what hospital procurement actually asks for, and where to start."},
 	{"/insights/eucs-status", "insight-eucs.html", "EUCS Status: What It Means for C5 | GovaGuard", "The EU cloud certification scheme is still not adopted. Current status, the sovereignty debate, and why BSI C5 remains the German benchmark."},
@@ -428,8 +428,8 @@ func main() {
 			return
 		}
 		data := PageData{
-			Title:       "Healthtech Security · Consultancy · Cologne | GovaGuard",
-			Description: "Healthtech security that passes audits, regulators and customers: fixed-price Security and Audit Readiness Check, founder-led from Cologne.",
+			Title:       "Health Tech Security · Consultancy · Cologne | GovaGuard",
+			Description: "Health tech security that passes audits, regulators and customers: fixed-price Security and Audit Readiness Check, founder-led from Cologne.",
 			BookingURL:  bookingURL,
 		}
 		tmpl.ExecuteTemplate(w, "index.html", data)
