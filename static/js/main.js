@@ -30,11 +30,11 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // Observe service cards
-    document.querySelectorAll('.service-card').forEach((card, index) => {
+    // Observe cards (reveal on scroll)
+    document.querySelectorAll('.service-card, .practice-card, .principle, .capability, .founder-card, .stat-tile').forEach((card, index) => {
         card.style.opacity = '0';
         card.style.transform = 'translateY(30px)';
-        card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+        card.style.transition = `all 0.6s ease ${(index % 4) * 0.1}s`;
         observer.observe(card);
     });
 
@@ -304,3 +304,21 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 });
+
+// Process timeline: clicking a step number opens its details, closes the
+// others and moves the green highlight to that step.
+(function () {
+    var dots = document.querySelectorAll('.timeline-dot[aria-controls]');
+    dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+            var wasOpen = dot.getAttribute('aria-expanded') === 'true';
+            dots.forEach(function (other) {
+                var panel = document.getElementById(other.getAttribute('aria-controls'));
+                var isThis = other === dot;
+                other.setAttribute('aria-expanded', String(isThis && !wasOpen));
+                if (panel) panel.hidden = !(isThis && !wasOpen);
+                other.closest('.timeline-step').classList.toggle('is-active', isThis);
+            });
+        });
+    });
+})();

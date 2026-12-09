@@ -21,7 +21,11 @@
       "@type": "ProfessionalService",
       "name": "GovaGuard",
       "url": "https://govaguard.com/",
-      "description": "Founder-led consulting for security certifications: ISO 27001, SOC 2, BSI C5, NIS2, DORA, HIPAA.",
+      "description": "Founder-led cybersecurity firm for healthtech providers: security and BSI C5 readiness, TR-03161, NIS2, ISO 27001 and penetration testing for companies selling to hospitals, practices and health insurers.",
+      "founder": [
+        {"@type": "Person", "name": "Manuel Eckarth"},
+        {"@type": "Person", "name": "Nils Carstensen"}
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Holleratherstraße 9",
@@ -42,68 +46,49 @@
     <!-- Navigation -->
     <nav class="nav">
         <div class="nav-container">
-            <div class="logo">
+            <a href="#top" class="logo logo-link" aria-label="GovaGuard, back to top">
                 <span class="logo-bracket">[</span>
                 <span class="logo-text">GOVAGUARD</span>
                 <span class="logo-bracket">]</span>
-            </div>
+            </a>
             <div class="nav-links">
-                <a href="/iso-27001" class="nav-link">ISO 27001</a>
-                <a href="/soc-2" class="nav-link">SOC 2</a>
-                <a href="/de/c5-testat" class="nav-link">C5</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="/grube" class="nav-link nav-link-grube">Grube</a>
+                <a href="#founders" class="nav-link">Founders</a>
                 <a href="/insights" class="nav-link">Insights</a>
-                <a href="/cost-estimator" class="nav-link">Calculator</a>
-                {{if .BookingURL}}<a href="{{.BookingURL}}" target="_blank" rel="noopener" class="nav-link nav-link-cta" data-umami-event="book-call">Book Intro Call</a>{{else}}<a href="#contact" class="nav-link nav-link-cta">Secure Consultation</a>{{end}}
+                {{if .BookingURL}}<a href="{{.BookingURL}}" target="_blank" rel="noopener" class="nav-link nav-link-cta" data-umami-event="book-call">Book discovery call</a>{{else}}<a href="#contact" class="nav-link nav-link-cta">Talk to a Founder</a>{{end}}
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section id="top" class="hero">
         <div class="hero-container">
             <div class="hero-badge">
                 <span class="status-dot"></span>
-                <span>Founder-Led &middot; Cologne &middot; EU + US</span>
+                <span>Healthtech Security &middot; Consultancy &middot; Cologne</span>
             </div>
 
             <h1 class="hero-title">
-                <span class="title-line">Security Certifications</span>
-                <span class="title-line title-line-accent">That Open Markets</span>
+                <span class="title-line">Security that passes</span>
+                <span class="title-line title-line-accent">audits, regulators and customers.</span>
             </h1>
 
-            <p class="hero-description">
-                ISO 27001, SOC 2 and BSI C5 — run personally by our two founders,
-                from gap analysis to passed audit. Fixed scope, fixed quote,
-                no compliance theater. Your team keeps shipping.
-            </p>
+            <p class="hero-description">Certification, compliance and real security for healthtech. Our fixed-price Readiness Check shows your gaps and next steps in 2–3 weeks.</p>
 
             <div class="hero-cta">
                 {{if .BookingURL}}
                 <a href="{{.BookingURL}}" target="_blank" rel="noopener" class="btn btn-primary" data-umami-event="book-call">
-                    <span class="btn-text">Book an intro call</span>
+                    <span class="btn-text">Book discovery call</span>
                     <span class="btn-arrow">→</span>
                 </a>
                 {{else}}
                 <a href="#contact" class="btn btn-primary">
-                    <span class="btn-text">Request Secure Consultation</span>
+                    <span class="btn-text">Talk to a founder</span>
                     <span class="btn-arrow">→</span>
                 </a>
                 {{end}}
-                <a href="#contact" class="hero-secondary">Prefer writing? Use the secure form ↓</a>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <div class="stat-number">2</div>
-                        <div class="stat-label">Founders on every engagement</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">1</div>
-                        <div class="stat-label">Control set — ISO 27001, SOC 2, C5</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">24h</div>
-                        <div class="stat-label">Response time</div>
-                    </div>
-                </div>
+                <a href="/cost-estimator" class="hero-secondary" data-umami-event="hero-estimator">Estimate cost &amp; timeline →</a>
             </div>
         </div>
 
@@ -111,135 +96,207 @@
         <div class="grid-overlay"></div>
     </section>
 
-    <!-- Framework Router -->
-    <section id="frameworks" class="services">
+    <!-- Proof -->
+    <!-- Pain -->
+    <section id="pain" class="pain">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">// CERTIFICATION FRAMEWORKS</span>
-                <h2 class="section-title">Three Certificates Open Most Markets</h2>
+                <span class="section-tag">// SOUND FAMILIAR?</span>
+                <h2 class="section-title">Security is blocking revenue, not just audits.</h2>
             </div>
 
-            <div class="framework-grid">
-                <div class="framework-card">
-                    <span class="framework-region">EU · Global</span>
-                    <h3>ISO 27001</h3>
-                    <p>The certificate that unlocks enterprise sales. Gap analysis to passed audit, without the 12-month slog.</p>
-                    <a href="/iso-27001" class="framework-link">Read more →</a>
+            <div class="principles-grid">
+                <div class="principle">
+                    <h3>Deals stall in procurement.</h3>
+                    <p>Customers ask for certificates, attestations or other security evidence. Until you can deliver, the deal is at risk.</p>
                 </div>
-                <div class="framework-card">
-                    <span class="framework-region">United States</span>
-                    <h3>SOC 2</h3>
-                    <p>The report every US enterprise buyer asks for. We reuse your ISO 27001 work instead of duplicating it.</p>
-                    <a href="/soc-2" class="framework-link">Read more →</a>
+                <div class="principle">
+                    <h3>Legal deadlines are coming.</h3>
+                    <p>Serving regulated customers brings new requirements: C5 Type 2 under the new C5:2026 catalogue from June 2027, and NIS2.</p>
                 </div>
-                <div class="framework-card">
-                    <span class="framework-region">Germany</span>
-                    <h3>BSI C5</h3>
-                    <p>Mandatory in practice for public sector and healthcare cloud (§ 393 SGB V). Preparation that holds up to the auditor.</p>
-                    <a href="/de/c5-testat" class="framework-link">Mehr erfahren →</a>
+                <div class="principle">
+                    <h3>Security runs on the side.</h3>
+                    <p>There is no security team. The CTO handles it next to the product, without documented controls, policies or an evidence trail.</p>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="framework-list-compact">
-                <p class="framework-list-intro">Also in our practice:</p>
-                <ul>
-                    <li><a href="/de/nis2">NIS2</a> <span>— EU legal obligation with real fines; check your scope (DE)</span></li>
-                    <li><a href="/dora">DORA</a> <span>— in force since January 2025, for financial entities and their ICT providers</span></li>
-                    <li><a href="/hipaa">HIPAA / HITRUST</a> <span>— the entry ticket for US health tech</span></li>
-                    <li><a href="/iso-42001">ISO 42001</a> <span>— certifiable AI governance, built on your ISMS</span></li>
-                    <li><a href="/cra">Cyber Resilience Act</a> <span>— CE marking for software, full obligations December 2027</span></li>
+    <!-- Services = process: four steps, each one a service -->
+    <section id="services" class="practices">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// WHAT WE DO</span>
+                <h2 class="section-title">From first assessment to proven security.</h2>
+                <p class="section-lede">Certified where you need it, compliant where the law asks, secure where attackers look. The founders do the work at every step. No juniors, no lock-in.</p>
+            </div>
+
+
+            <ol class="timeline">
+                <li class="timeline-step is-active">
+                    <button type="button" class="timeline-dot" aria-expanded="false" aria-controls="step-01-detail" aria-label="Step 01: more information">01</button>
+                    <span class="timeline-meta">2–3 weeks · fixed price</span>
+                    <h3 class="timeline-title">Security and Audit Readiness Check</h3>
+                    <p class="timeline-summary">Know what applies, where your gaps are and what to fix first.</p>
+                    <div class="timeline-detail" id="step-01-detail" hidden>
+                        <p>Which certificates, laws and customer requirements apply to you, where your gaps are and what to fix first, across compliance and technical security.</p>
+                        <ul class="outcome-tags" aria-label="Outcomes">
+                            <li>Certification</li><li>Compliance</li><li>Security</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-step">
+                    <button type="button" class="timeline-dot" aria-expanded="false" aria-controls="step-02-detail" aria-label="Step 02: more information">02</button>
+                    <span class="timeline-meta">Build</span>
+                    <h3 class="timeline-title">Build security that works</h3>
+                    <p class="timeline-summary">Controls, policies and evidence that hold up, built with your engineers.</p>
+                    <div class="timeline-detail" id="step-02-detail" hidden>
+                        <p>Policies, risk management and evidence, together with the technical controls behind them: cloud hardening, identity &amp; access, logging, secure development, incident response. Built with your engineers, without slowing the product.</p>
+                        <ul class="outcome-tags" aria-label="Outcomes">
+                            <li>Certification</li><li>Compliance</li><li>Security</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-step">
+                    <button type="button" class="timeline-dot" aria-expanded="false" aria-controls="step-03-detail" aria-label="Step 03: more information">03</button>
+                    <span class="timeline-meta">Test</span>
+                    <h3 class="timeline-title">Test it before attackers do</h3>
+                    <p class="timeline-summary">Pentests and retests that find the gaps before anyone else does.</p>
+                    <div class="timeline-detail" id="step-03-detail" hidden>
+                        <p>Pentests for web, API, mobile and cloud, with retests that confirm the fix. Also the evidence for TR-03161 and hospital security reviews.</p>
+                        <ul class="outcome-tags" aria-label="Outcomes">
+                            <li>Compliance</li><li>Security</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-step">
+                    <button type="button" class="timeline-dot" aria-expanded="false" aria-controls="step-04-detail" aria-label="Step 04: more information">04</button>
+                    <span class="timeline-meta">Prove</span>
+                    <h3 class="timeline-title">Prove it, keep it</h3>
+                    <p class="timeline-summary">Certificate or regulatory evidence, then ongoing security.</p>
+                    <div class="timeline-detail" id="step-04-detail" hidden>
+                        <p>Attestation or certificate where you need one (C5, ISO 27001) and evidence for regulators (§393 SGB V, NIS2, MDR). Then ongoing support: vulnerability management, incident readiness, re-audits.</p>
+                        <ul class="outcome-tags" aria-label="Outcomes">
+                            <li>Certification</li><li>Compliance</li><li>Security</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+
+            <div class="services-footer">
+                <ul class="chip-list" aria-label="Frameworks">
+                    <li><a href="/iso-27001">ISO 27001</a></li>
+                    <li><a href="/de/c5-testat">BSI C5</a></li>
+                    <li><span>TR-03161</span></li>
+                    <li><a href="/de/nis2">NIS2</a></li>
+                    <li><span>GDPR</span></li>
+                    <li><span>MDR</span></li>
                 </ul>
-            </div>
-
-            <div class="inline-cta">
-                <p>Not sure which one your deal needs? Ask us — we run all of them.</p>
-                {{if .BookingURL}}
-                <a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book an intro call →</a>
-                {{else}}
-                <a href="#contact">Request Secure Consultation →</a>
-                {{end}}
+                <div class="services-cta">
+                    {{if .BookingURL}}
+                    <a href="{{.BookingURL}}" target="_blank" rel="noopener" class="btn btn-primary" data-umami-event="book-call">
+                        <span class="btn-text">Book discovery call</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    {{else}}
+                    <a href="#contact" class="btn btn-primary">
+                        <span class="btn-text">Book discovery call</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    {{end}}
+                    <a href="/cost-estimator" class="hero-secondary" data-umami-event="services-estimator">Estimate cost &amp; timeline →</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- How it works -->
-    <section id="process" class="services">
+    <!-- Founders -->
+    <section id="founders" class="founders-section">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">// HOW IT WORKS</span>
-                <h2 class="section-title">You Hand It Over. We Run It.</h2>
+                <span class="section-tag">// THE FOUNDERS</span>
+                <h2 class="section-title">Two practitioners. One ambition.</h2>
+                <p class="section-lede">Together we build security, compliance and the cloud platform for an FDA-cleared, EU MDR medical device. We started GovaGuard to support companies facing the same challenges.</p>
             </div>
 
-            <div class="services-grid">
-                <div class="service-card" data-index="01">
-                    <div class="service-header">
-                        <span class="service-number">01</span>
-                        <h3 class="service-title">Gap Analysis</h3>
+            <div class="founder-grid">
+                <article class="founder-card">
+                    <img src="/static/img/founders/manuel.jpg" alt="Manuel Eckarth" class="founder-photo founder-photo-img" width="140" height="140">
+                    <div class="founder-text">
+                        <h3>Manuel Eckarth</h3>
+                        <p class="founder-role">Co-founder · Compliance &amp; audit</p>
+                        <ul class="founder-facts">
+                            <li>Information Security Officer in MedTech, proven in fast-growing, highly regulated environments.</li>
+                            <li>Led certification from a blank page to ISO 27001 and a BSI C5 Type 2 attestation, and keeps management systems running and improving.</li>
+                            <li>Works daily with GDPR, HIPAA, NIS2, the CRA and the EU AI Act.</li>
+                        </ul>
                     </div>
-                    <p class="service-description">
-                        The small first step: we measure the real distance between where
-                        you stand and the certificate you need — and turn it into a fixed quote.
-                    </p>
-                </div>
+                </article>
 
-                <div class="service-card" data-index="02">
-                    <div class="service-header">
-                        <span class="service-number">02</span>
-                        <h3 class="service-title">We Build</h3>
+                <article class="founder-card">
+                    <img src="/static/img/founders/nils.jpg" alt="Nils Carstensen" class="founder-photo founder-photo-img" width="140" height="140">
+                    <div class="founder-text">
+                        <h3>Nils Carstensen</h3>
+                        <p class="founder-role">Co-founder · Security engineering &amp; cloud</p>
+                        <ul class="founder-facts">
+                            <li>Cloud specialist for complex systems in regulated industries.</li>
+                            <li>Head of Technology in MedTech, with all five CNCF Kubernetes certifications.</li>
+                            <li>Passionate about security, from cloud to code.</li>
+                        </ul>
                     </div>
-                    <p class="service-description">
-                        We build the management system on your stack — one control set
-                        that can produce ISO 27001, SOC 2 and C5. Your engineers stay on product.
-                    </p>
-                </div>
-
-                <div class="service-card" data-index="03">
-                    <div class="service-header">
-                        <span class="service-number">03</span>
-                        <h3 class="service-title">You Pass</h3>
-                    </div>
-                    <p class="service-description">
-                        We prepare the evidence and sit in the audit with you.
-                        After the certificate, we keep it audit-ready.
-                    </p>
-                </div>
-            </div>
-
-            <div class="inline-cta">
-                <p>The gap analysis is the whole commitment. Everything after it comes with a fixed quote.</p>
-                {{if .BookingURL}}
-                <a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book an intro call →</a>
-                {{else}}
-                <a href="#contact">Request Secure Consultation →</a>
-                {{end}}
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Who you work with -->
-    <section class="founders" id="proof">
+    <!-- FAQ -->
+    <section id="faq" class="c5-faq">
         <div class="section-container">
-            <div class="founders-strip">
-                <span class="section-tag">// WHO YOU WORK WITH</span>
-                <p>Every engagement is led personally by <strong>Nils Carstensen</strong> and <strong>Manuel Eckarth</strong>, GovaGuard's founders — practitioners who hold active CTO and CISO roles, build the management systems they certify, and sit in the audits they prepare. No handoff to juniors.</p>
-                <p class="founders-meta">Deep practice in medical devices (SaMD/FDA), cloud for the public sector and healthcare (§ 393 SGB V), and ICT vendors serving financial entities. Also hands-on: penetration tests and red-team exercises, usually as part of certification readiness.</p>
+            <div class="section-header">
+                <span class="section-tag">// FAQ</span>
+                <h2 class="section-title">Common questions</h2>
             </div>
-            <!-- TESTIMONIALS (prepared, intentionally disabled).
-                 html/template strips HTML comments from rendered output, so this block never ships.
-                 Activate once 3-5 real, approved customer quotes exist (see
-                 .claude/product-marketing-context.md, social proof section).
-                 Never publish invented or unattributed quotes.
-
-            <div class="testimonials">
-                <div class="section-header">
-                    <span class="section-tag">// WHAT CLIENTS SAY</span>
-                </div>
-                <figure class="testimonial">
-                    <blockquote>QUOTE</blockquote>
-                    <figcaption>NAME, ROLE — COMPANY (or: role, industry, headcount if anonymized)</figcaption>
-                </figure>
-            </div>
-            -->
+            <details class="faq-item">
+                <summary>What does it cost?</summary>
+                <p>
+                    The Security and Audit Readiness Check is fixed-price. It ends with a
+                    roadmap and a fixed quote for the next steps, so you know the cost
+                    before you commit. For a first range, use our
+                    <a href="/cost-estimator">cost estimator</a>. Auditor fees for an
+                    attestation or certificate come on top and are paid to the auditor
+                    directly.
+                </p>
+            </details>
+            <details class="faq-item">
+                <summary>How long does it take?</summary>
+                <p>
+                    The Readiness Check takes 2&ndash;3 weeks. Reaching C5 Type 1 readiness
+                    typically takes 3&ndash;6 months, depending on where you start. For
+                    Type 2, an observation period of usually 6&ndash;12 months follows, in
+                    which your controls must demonstrably work.
+                </p>
+            </details>
+            <details class="faq-item">
+                <summary>How much of my team's time does it take?</summary>
+                <p>
+                    We do the heavy lifting: drafting policies, structuring evidence and
+                    preparing the audit. Your team makes the decisions and implements
+                    technical changes in its own systems. The Readiness Check tells you
+                    how much time to plan, so it fits around product development.
+                </p>
+            </details>
+            <details class="faq-item">
+                <summary>Do you also do the audit?</summary>
+                <p>
+                    No, and that is deliberate. We prepare you, and an independent auditor
+                    issues the attestation or certificate: an auditing firm for C5, an
+                    accredited certification body for ISO 27001. That separation keeps the
+                    result credible with hospitals and regulators.
+                </p>
+            </details>
         </div>
     </section>
 
@@ -251,8 +308,8 @@
                     <span class="section-tag">// SECURE CHANNEL</span>
                     <h2 class="section-title">Talk Directly to the Founders</h2>
                     <p class="contact-description">
-                        Your message goes directly to the founders — no sales team, no ticket
-                        queue. We respond to qualified inquiries within 24 hours.
+                        A hospital asking for C5, a deadline coming up or an app to
+                        test: your message goes directly to the founders. No sales team, no ticket queue. We respond within 24 hours.
                     </p>
 
                     <div class="contact-methods">
@@ -262,7 +319,7 @@
                         </div>
                         <div class="contact-method">
                             <span class="contact-label">Your Contacts</span>
-                            <span class="contact-value">Nils Carstensen &amp; Manuel Eckarth</span>
+                            <span class="contact-value">Manuel Eckarth &amp; Nils Carstensen</span>
                         </div>
                     </div>
                 </div>
@@ -270,10 +327,10 @@
                 <div class="contact-form-wrapper">
                     {{if .BookingURL}}
                     <div class="booking-card">
-                        <p class="booking-title">Fastest path: book an intro call</p>
-                        <p class="booking-note">Pick a slot — you'll talk to a founder, not a sales team.</p>
+                        <p class="booking-title">Start with the Security and Audit Readiness Check</p>
+                        <p class="booking-note">Fixed price, 2–3 weeks. Pick a slot to scope it with a founder.</p>
                         <a href="{{.BookingURL}}" target="_blank" rel="noopener" class="btn btn-primary btn-full" data-umami-event="book-call">
-                            <span class="btn-text">Book an intro call</span>
+                            <span class="btn-text">Book discovery call</span>
                             <span class="btn-arrow">→</span>
                         </a>
                         <p class="booking-divider">Or use the secure form:</p>
@@ -328,10 +385,20 @@
                             <label for="framework" class="form-label">What do you need?</label>
                             <select id="framework" name="framework" class="form-select">
                                 <option value="">Not sure yet</option>
-                                <option value="iso-27001">ISO 27001</option>
-                                <option value="c5">BSI C5</option>
-                                <option value="soc-2">SOC 2</option>
-                                <option value="nis2">NIS2</option>
+                                <optgroup label="Services">
+                                    <option value="audit-readiness">Certification &amp; audit readiness</option>
+                                    <option value="engineering">Security engineering &amp; specialist topics</option>
+                                    <option value="offensive">Offensive security / pentest</option>
+                                </optgroup>
+                                <optgroup label="Grube">
+                                    <option value="grube">Grube: design partner / early access</option>
+                                </optgroup>
+                                <optgroup label="A specific framework">
+                                    <option value="iso-27001">ISO 27001</option>
+                                    <option value="c5">BSI C5</option>
+                                    <option value="soc-2">SOC 2</option>
+                                    <option value="nis2">NIS2</option>
+                                </optgroup>
                                 <option value="other">Something else</option>
                             </select>
                         </div>
@@ -344,14 +411,14 @@
                                 class="form-textarea"
                                 rows="4"
                                 required
-                                placeholder="Describe your security requirements..."
+                                placeholder="Where do you stand, and what do you need?"
                             ></textarea>
                         </div>
 
                         <input type="hidden" id="source_page" name="source_page" value="">
 
                         <button type="submit" class="btn btn-primary btn-full" data-umami-event="form-submit">
-                            <span class="btn-text">Request Secure Consultation</span>
+                            <span class="btn-text">Send to the founders</span>
                             <span class="btn-arrow">→</span>
                         </button>
 
@@ -378,8 +445,8 @@
                         <span class="logo-bracket">]</span>
                     </div>
                     <p class="footer-tagline">
-                        Security Certification Consulting<br>
-                        ISO 27001 · SOC 2 · BSI C5 — founder-led, from Cologne
+                        Founder-led cybersecurity firm from Cologne<br>
+                        Audit readiness · Security engineering · Offensive security
                     </p>
                 </div>
 
@@ -387,16 +454,18 @@
                     <div class="footer-column">
                         <p class="footer-heading">Get Started</p>
                         <ul class="footer-list">
-                            {{if .BookingURL}}<li><a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book intro call</a></li>{{end}}
+                            {{if .BookingURL}}<li><a href="{{.BookingURL}}" target="_blank" rel="noopener" data-umami-event="book-call">Book discovery call</a></li>{{end}}
                             <li><a href="#contact">Secure form</a></li>
-                            <li><a href="#process">How we work</a></li>
-                            <li><a href="#frameworks">Frameworks</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="/cost-estimator">Cost estimator</a></li>
                         </ul>
                     </div>
 
                     <div class="footer-column">
                         <p class="footer-heading">Company</p>
                         <ul class="footer-list">
+                            <li><a href="/grube">Grube by GovaGuard</a></li>
+                            <li><a href="#founders">Founders</a></li>
                             <li><a href="/insights">Insights</a></li>
                             <li><a href="#contact">Contact</a></li>
                             <li><a href="/imprint">Imprint</a></li>
