@@ -3,7 +3,9 @@ package main
 import (
 	"bytes"
 	"context"
+	"crypto/sha256"
 	"embed"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"html/template"
@@ -384,9 +386,20 @@ func buildEstimatorResult(fw string, team int, infra, loc, bookingURL string) st
 	return b.String()
 }
 
+// assetURL appends a content hash to a /static/ path so browsers and the
+// Cloudflare cache fetch a fresh copy whenever the file changes.
+func assetURL(path string) string {
+	b, err := content.ReadFile(strings.TrimPrefix(path, "/"))
+	if err != nil {
+		return path
+	}
+	sum := sha256.Sum256(b)
+	return path + "?v=" + hex.EncodeToString(sum[:4])
+}
+
 func main() {
 	// Parse templates
-	tmpl := template.Must(template.ParseFS(content, "templates/*.html"))
+	tmpl := template.Must(template.New("").Funcs(template.FuncMap{"asset": assetURL}).ParseFS(content, "templates/*.html"))
 
 	notionAPIURL := os.Getenv("NOTION_API_URL")
 	if notionAPIURL == "" {
